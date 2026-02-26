@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-denim: #3D5A80;
+  --color-denim-dark: #2C4A6E;
+  --color-amber: #E5A84B;
+  --color-amber-dark: #D4952E;
+  --color-mint: #89C5A8;
+  --color-light: #F2F0ED;
+  --color-navy: #1B2838;
+  --font-sans: var(--font-albert-sans);
+}
+
+body {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  color: #1B2838;
+  background: #FFFFFF;
+}
